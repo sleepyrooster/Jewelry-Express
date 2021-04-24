@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- External Style Sheets -->
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+
+    <!-- Universal Style Sheets -->
+    <link rel="stylesheet" href="../../CSS/header.css" />
+    <link rel="stylesheet" href="../../CSS/animations.css" />
+    <link rel="stylesheet" href="../../CSS/body.css" />
+
+    <!-- Native Style Sheet -->
+    <link rel="stylesheet" href="../../CSS/contact.css" <!-- External Scritps -- />
+
+    <!--JQery 3.2.1-->
+    <script
+      src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+      integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+      crossorigin="anonymous"
+    ></script>
+    <!--Popper-->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+      integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+      crossorigin="anonymous"
+    ></script>
+    <!--Bootstrap 4 Min JS-->
+    <script
+      src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+      integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+      crossorigin="anonymous"
+    ></script>
+
+    <!--Font Awesom Icon Library-->
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
+      integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ"
+      crossorigin="anonymous"
+    />
+ <!-- Google Fonts -->
+ <link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Roboto&display=swap" rel="stylesheet">
+
+  <!-- Firebase -->
+    <!-- update the version number as needed -->
+    <script defer src="/__/firebase/8.3.2/firebase-app.js"></script>
+    <!-- include only the Firebase features as you need -->
+    <script defer src="/__/firebase/8.3.2/firebase-auth.js"></script>
+    <script defer src="/__/firebase/8.3.2/firebase-firestore.js"></script>
+    <script defer src="/__/firebase/8.3.2/firebase-functions.js"></script>
+    <script defer src="/__/firebase/8.3.2/firebase-storage.js"></script>
+    <script defer src="/__/firebase/8.3.2/firebase-analytics.js"></script>
+    <script defer src="/__/firebase/8.3.2/firebase-remote-config.js"></script>
+    <script defer src="/__/firebase/8.3.2/firebase-performance.js"></script>
+    <!-- 
+      initialize the SDK after all desired features are loaded, set useEmulator to false
+      to avoid connecting the SDK to running emulators.
+    -->
+    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+      <!-- Native jquery -->
+<script src="../JS/redirect.js"></script>
+<script src="../JS/userInfo.js"></script>
+
+<!-- Title -->
+    <title>Contact Us</title>
+</head>
+<body>
+    
+<!-- Header -->
+<header >
+    <nav class="navbar navbar-expand-md navbar-light fixed-top bg-light">
+      <a class="navbar-brand" href="../index.html">Jewelry Express</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav mr-auto">
+          <!-- Men 👨  -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="dropdown03" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Men</a>
+            <div class="dropdown-menu" aria-labelledby="dropdown03">
+                  <a class="dropdown-item" href="../../HTML/men_Bracelet.html">Bracelet</a>
+                  <a class="dropdown-item" href="../../HTML/men_Chain.html">Chain</a>
+                  <a class="dropdown-item" href="../../HTML/men_Earring.html">Earring</a>
+                  <a class="dropdown-item" href="../../HTML/men_Ring.html">Ring</a>
+            </div>
+          </li>
+          <!-- Women 👩  -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="dropdown03" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Women</a>
+            <div class="dropdown-menu" aria-labelledby="dropdown03">
+              <a class="dropdown-item" href="../../women_Bracelet.html">Bracelet</a>
+              <a class="dropdown-item" href="../../women_Chain.html">Chain</a>
+              <a class="dropdown-item" href="../../HTML/women_Earring.html">Earring</a>
+              <a class="dropdown-item" href="../../HTML/women_Ring.html">Ring</a>
+            </div>
+          </li>
+          <!-- About Page -->
+          <li class="nav-item">
+            <a class="nav-link" href="../HTML/about.html">About</a>
+          </li>
+          <!-- Contact Page -->
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Search Bar -->
+        <form class="form-inline my-2 my-md-0">
+          <input class="form-control" type="text" placeholder="Search" aria-label="Search">
+        </form>
+
+    <!-- Cart and Acoount -->
+      <button id="cart" type="button" class="btn-white cart" onclick="userCart()"><i class='fas fa-shopping-cart' style='font-size:36px'></i></button>
+      <button id="account" type="button" class="btn-white account" onclick="userLogIn()" >Account</button>
+      </div>
+      </div>
+    </nav>
+</header>
+<br>
+
+<!-- Contact Info -->
+<section class=" container contact">
+<div class="row">
+    <div class="col-md-8">
+        <!-- Contact Body -->
+        <div class="row pb-3">
+            <h2>Contact Us</h2>
+      <p>We know that our products peck ur interest, and you might have some questions regarding our products or any of our services we provide.<br>
+      Feel free to contact us if you have any issues or queries regarding our products.<br>
+      We would be happy to answer any questions that you may have</p>
+        </div>
+        <hr>
+        <!-- Social Contacts -->
+        <div class="row pt-5 pb-5">
+            <div class="col-sm-4">
+                <i class='fab fa-facebook' style='font-size:75px'></i>
+                <h3>Give Us A Shout On Facebook</h3>
+                <p><a class="btn" href="#" role="button">Write Us &raquo;</a></p>
+              </div>
+              <div class="col-lg-4">
+                <i class='fab fa-instagram' style='font-size:75px'></i>
+                <h3>Message Us On instagram</h3>
+                <p><a class="btn" href="#" role="button">Message Us &raquo;</a></p>
+              </div><!-- /.col-lg-4 -->
+              <div class="col-lg-4">
+                <i class='fas fa-envelope-open' style='font-size:75px'></i>
+                <h3>Give Us An Email</h3>
+                <p><a class="btn" href="#" role="button">Email Us &raquo;</a></p>
+              </div><!-- /.col-lg-4 -->
+        </div>
+    </div>
+    <div class="col-md-4">
+        <iframe class="location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247857.14989868345!2d-61.11060269574124!3d13.912812830820286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c406065f12da31d%3A0x6e7486c4e8399df5!2sSt%20Lucia!5e0!3m2!1sen!2s!4v1617404956645!5m2!1sen!2s" width="430" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="footer mt-auto py-3 bg-light">
+  <div class="container">
+    <span class="text-dark">
+      <div class="row">
+        <div class="col-md-4 text-left text-dark">
+          <h3>Shop</h5>
+        </div>
+        <div class="col-md-4 text-left text-dark">
+          <h3>Information</h5>
+        </div>
+        <div class="col-md-4 text-left text-dark">
+          <h3>Follow Us</h5>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <ul class="list-unstyled">
+            <li> <a class="text-muted" href="">Men</a></li>
+            <li><a class="text-muted" href="">Women</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <ul class="list-unstyled">
+            <li> <a class="text-muted" href="./about.html">About Us</a></li>
+            <li><a class="text-muted" href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <a class="text-muted" href="http://www.facebook.com/">
+            <i class='fab fa-facebook' style='font-size:36px'></i>
+        </a>
+        <a class="text-muted" href="https://www.instagram.com/">
+            <i class='fab fa-instagram' style='font-size:36px'></i>
+        </a>
+        <a class="text-muted" href="https://www.youtube.com/">
+            <i class='fab fa-youtube' style='font-size:36px'></i>
+        </a>
+        </div>
+      </div>
+      <hr>
+      <p>&copy; 2021 Jewelry Express &middot;
+      </p>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <!-- External Style Sheets -->
+     <link
+     rel="stylesheet"
+     href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+   />
+
+   <!-- Universal Style Sheets -->
+   <link rel="stylesheet" href="../../CSS/header.css" />
+   <link rel="stylesheet" href="../../CSS/animations.css" />
+   <link rel="stylesheet" href="../../CSS/body.css" />
+
+   <!-- Native Style Sheet -->
+   <link rel="stylesheet" href="../../CSS/contact.css" <!-- External Scritps -- />
+
+   <!--JQery 3.2.1-->
+   <script
+     src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+     integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+     crossorigin="anonymous"
+   ></script>
+   <!--Popper-->
+   <script
+     src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+     integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+     crossorigin="anonymous"
+   ></script>
+   <!--Bootstrap 4 Min JS-->
+   <script
+     src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+     integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+     crossorigin="anonymous"
+   ></script>
+
+   <!--Font Awesom Icon Library-->
+   <link
+     rel="stylesheet"
+     href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
+     integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ"
+     crossorigin="anonymous"
+   />
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Roboto&display=swap" rel="stylesheet">
+
+ <!-- Firebase -->
+   <!-- update the version number as needed -->
+   <script defer src="/__/firebase/8.3.2/firebase-app.js"></script>
+   <!-- include only the Firebase features as you need -->
+   <script defer src="/__/firebase/8.3.2/firebase-auth.js"></script>
+   <script defer src="/__/firebase/8.3.2/firebase-firestore.js"></script>
+   <script defer src="/__/firebase/8.3.2/firebase-functions.js"></script>
+   <script defer src="/__/firebase/8.3.2/firebase-storage.js"></script>
+   <script defer src="/__/firebase/8.3.2/firebase-analytics.js"></script>
+   <script defer src="/__/firebase/8.3.2/firebase-remote-config.js"></script>
+   <script defer src="/__/firebase/8.3.2/firebase-performance.js"></script>
+   <!-- 
+     initialize the SDK after all desired features are loaded, set useEmulator to false
+     to avoid connecting the SDK to running emulators.
+   -->
+   <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+
+   <script src="../../JS/redirect.js"></script>
+   <script src="../../JS/userInfo.js"></script>
+   <script src="../../JS/log-in.js"></script>
+
+    <title>Account-Jewelry Express</title>
+</head>
+<body>
+        
+<!-- Header -->
+<header >
+    <nav class="navbar navbar-expand-md navbar-light fixed-top bg-light">
+      <a class="navbar-brand" href="../../index.html">Jewelry Express</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav mr-auto">
+          <!-- Men 👨  -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="dropdown03" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Men</a>
+            <div class="dropdown-menu" aria-labelledby="dropdown03">
+                  <a class="dropdown-item" href="../../HTML/men_Bracelet.html">Bracelet</a>
+                  <a class="dropdown-item" href="../../HTML/men_Chain.html">Chain</a>
+                  <a class="dropdown-item" href="../../HTML/men_Earring.html">Earring</a>
+                  <a class="dropdown-item" href="../../HTML/men_Ring.html">Ring</a>
+            </div>
+          </li>
+          <!-- Women 👩  -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="dropdown03" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Women</a>
+            <div class="dropdown-menu" aria-labelledby="dropdown03">
+              <a class="dropdown-item" href="../../women_Bracelet.html">Bracelet</a>
+              <a class="dropdown-item" href="../../women_Chain.html">Chain</a>
+              <a class="dropdown-item" href="../../HTML/women_Earring.html">Earring</a>
+              <a class="dropdown-item" href="../../HTML/women_Ring.html">Ring</a>
+            </div>
+          </li>
+          <!-- About Page -->
+          <li class="nav-item">
+            <a class="nav-link" href="../HTML/about.html">About</a>
+          </li>
+          <!-- Contact Page -->
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Search Bar -->
+        <form class="form-inline my-2 my-md-0">
+          <input class="form-control" type="text" placeholder="Search" aria-label="Search">
+        </form>
+
+    <!-- Cart and Acoount -->
+      <button id="cart" type="button" class="btn-white cart" onclick="userCart()"><i class='fas fa-shopping-cart' style='font-size:36px'></i></button>
+      <button id="account" type="button" class="btn-white account active" onclick="userLogIn()" >Account</button>
+      </div>
+      </div>
+    </nav>
+</header>
+<br>
+<br>
+<br>
+<br>
+
+<button type="button" class="btn btn-primary" onclick="logOut()">🔏 Log Out</button>
+
+
+</body>
+</html>

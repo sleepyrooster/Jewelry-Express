@@ -1,0 +1,16 @@
+.contact{
+    padding-top: 100px;
+}
+
+.contact p {
+    font-size: 20px;
+}
+
+.location{
+    border-style: none;
+}
+
+.btn {
+background-color: #fff242;
+color: white;
+}
